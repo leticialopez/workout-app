@@ -18,11 +18,12 @@ A lightweight, distraction-free weekly fitness web application paired with a pri
 
 | Day | Focus Area | Platform | Session Details |
 | :--- | :--- | :--- | :--- |
-| **Monday** | Tai Chi Flow | YouTube | *Circulation & Balance Flow* (15 min) |
-| **Tuesday** | Low-Impact Strength / HIIT | FitOn Portal | *Beginner Starter Mix* |
-| **Wednesday** | Tai Chi Flow | YouTube | *Midweek Challenge Flow* (25 min) |
-| **Thursday** | Total Body Barre | FitOn Portal | *Barre Foundations* |
-| **Friday** | Low-Impact Tai Chi Flow | YouTube | *14-Day Low Impact Flow* (20 min) |
+| **Monday** | Strength | YouTube | *Caroline Girvan* |
+| **Tuesday** | Tai Chi | YouTube  | *Gentle Tai Chi Flow* |
+| **Wednesday** | Strength  | YouTube | **Caroline Girvan*  |
+| **Thursday** | Tai Chi | YouTube  | *Gentle Tai Chi Flow* |
+| **Friday** | Strength | YouTube | **Caroline Girvan*  |
+| **Saturday** | Tai Chi | YouTube | *Gentle Tai Chi Flow* |
 
 ---
 

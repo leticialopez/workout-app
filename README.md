@@ -7,10 +7,9 @@ A lightweight, distraction-free weekly fitness web application paired with a pri
 ## 📋 Overview
 
 * **Live Schedule Web App (`index.html`):** A single-file responsive dashboard built with **HTML5** and **Tailwind CSS** using the **"Lavender Dream"** aesthetic.
-* **Tai Chi Days (Mon / Wed / Fri):** Direct YouTube video integrations featuring low-impact circulation, balance, and core flows.
-* **Strength Days (Tue / Thu):** Direct portal links to **FitOn** to access structured, low-impact strength sessions (*Beginner Starter Mix* & *Barre Foundations*).
+* **Tai Chi Days (Tues / Thurs / Sat):** Youtube videos links provided.
+* **Strength Days (Mon / Wed / Fri):** Youtube videos links provided.
 * **AI Strength Generator:** Built-in interactive JavaScript modal for quick, custom weighted routine generation on demand.
-* **Family Fitness Challenge:** A private, multi-person group challenge hosted on the free **FitOn** app platform.
 
 ---
 
